@@ -1,6 +1,6 @@
 {
   "name": "@aetherien/oxmsg",
-  "version": "0.2.16",
+  "version": "0.2.17",
   "description": "js library for Microsoft Outlook Item files (.msg)",
   "main": "dist/index.js",
   "scripts": {
