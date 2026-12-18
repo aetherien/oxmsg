@@ -35,7 +35,7 @@
     "@babel/core": "^8.1.7",
     "@babel/plugin-transform-class-properties": "^8.1.5",
     "@babel/plugin-transform-classes": "^8.1.7",
-    "@babel/plugin-transform-typescript": "^8.1.7",
+    "@babel/plugin-transform-typescript": "^8.1.8",
     "@rollup/plugin-alias": "6.1.0",
     "@rollup/plugin-commonjs": "29.1.2",
     "@rollup/plugin-json": "6.2.0",
