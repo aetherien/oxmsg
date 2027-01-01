@@ -28,7 +28,7 @@
   "dependencies": {
     "address-rfc2822": "2.2.4",
     "cfb": "1.2.2",
-    "iconv-lite": "0.7.3",
+    "iconv-lite": "1.1.0",
     "uuid": "14.0.3"
   },
   "devDependencies": {
